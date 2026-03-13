@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  kafka-streams-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kafka-streams-app
+    volumes:
+      - ./build:/app/build
+      - ./config.properties:/app/config.properties
+      - ./.env:/app/.env
+    environment:
+      LOG_LEVEL: INFO

@@ -1,0 +1,32 @@
+{
+  "namespace": "examples",
+  "type": "record",
+  "name": "Event",
+  "fields": [
+    {"name": "id", "type": "string"},
+    {"name": "timestamp", "type": "long"},
+    {"name": "customer", "type": {
+      "type": "record",
+      "name": "Customer",
+      "fields": [
+        {"name": "name", "type": "string"},
+        {"name": "email", "type": "string"},
+        {"name": "address", "type": "string"},
+        {"name": "phone", "type": "string"}
+      ]
+      }
+    },
+    {"name": "order", "type": {
+      "type": "record",
+      "name": "Order",
+      "fields": [
+        {"name": "orderId", "type": "string"},
+        {"name": "product", "type": "string"},
+        {"name": "price", "type": "string"},
+        {"name": "department", "type": "string"},
+        {"name": "quantity", "type": "int"}
+      ]
+      }
+    }
+  ]
+}
